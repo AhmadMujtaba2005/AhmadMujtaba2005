@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150">
+<rect x=".5" y=".5" width="479" height="149" rx="18" fill="#0f0f16" stroke="#ffffff" stroke-opacity=".09"/>
+<text x="28" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#8b8ba0" letter-spacing="2">INTERNSHIP</text>
+<text x="452" y="42" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#5c5c70" text-anchor="end">↗</text>
+<text x="28" y="72" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="650" fill="#f4f4f8">chatquartz_frontend</text>
+<text x="28" y="98" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#9a9ab0">Landing site for an AI chatbot SaaS,</text>
+<text x="28" y="118" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#9a9ab0">built during my DataQuartz internship.</text>
+<circle cx="368" cy="124" r="5" fill="#f1e05a"/><text x="452" y="128.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8b8ba0" text-anchor="end">JavaScript</text></svg>
