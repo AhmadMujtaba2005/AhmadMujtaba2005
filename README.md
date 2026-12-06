@@ -28,18 +28,12 @@
 <img src="assets/sec-work.svg" alt="Selected work" width="100%" />
 
 <div align="center">
-<a href="https://github.com/AhmadMujtaba2005/chatquartz_frontend"><img src="assets/p-chatquartz.svg" alt="chatquartz_frontend" width="49%" /></a>
+<a href="https://github.com/AhmadMujtaba2005/convoa_frontend"><img src="assets/p-convoa.svg" alt="convoa_frontend" width="49%" /></a>
 <a href="https://github.com/AhmadMujtaba2005/task-manager-api-mongodb"><img src="assets/p-taskapi.svg" alt="task-manager-api-mongodb" width="49%" /></a>
 <a href="https://github.com/AhmadMujtaba2005/Operating-System-Lab-Programs"><img src="assets/p-oslab.svg" alt="Operating-System-Lab-Programs" width="49%" /></a>
 <a href="https://github.com/AhmadMujtaba2005/MovieDiscoveryWebsite"><img src="assets/p-movies.svg" alt="MovieDiscoveryWebsite" width="49%" /></a>
 </div>
 
 <br/>
-
-<img src="assets/sec-activity.svg" alt="Activity" width="100%" />
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/AhmadMujtaba2005/AhmadMujtaba2005/output/snake.svg" alt="Contribution graph" width="100%" />
-</div>
 
 <img src="assets/footer.svg" alt="Let's build something" width="100%" />
