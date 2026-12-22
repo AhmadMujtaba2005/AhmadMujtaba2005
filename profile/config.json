@@ -1,0 +1,39 @@
+{
+  "username": "AhmadMujtaba2005",
+  "name": "AHMAD",
+  "role": "Full stack developer heading into AI",
+  "location": "Lahore, Pakistan",
+  "photo": { "file": "photo.jpg", "crop": null, "backgroundTolerance": 48 },
+  "about": [
+    { "message": "build NestGuard: AI access control and surveillance", "date": "Dec 2026" },
+    { "message": "7th semester final exams started", "date": "this week" },
+    { "message": "full stack internship ended at DataQuartz", "date": "Sep 2026" },
+    { "message": "start BS Computer Science, University of Lahore", "date": "Sep 2023" }
+  ],
+  "stack": [
+    { "name": "React", "icon": "react" }, { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "TypeScript", "icon": "typescript" }, { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Node.js", "icon": "nodedotjs" }, { "name": "Express", "icon": "express" },
+    { "name": "FastAPI", "icon": "fastapi" }, { "name": "Python", "icon": "python" },
+    { "name": "MongoDB", "icon": "mongodb" }, { "name": "MySQL", "icon": "mysql" },
+    { "name": "Tailwind", "icon": "tailwindcss" }, { "name": "Redux", "icon": "redux" },
+    { "name": "C", "icon": "c" }, { "name": "C++", "icon": "cplusplus" },
+    { "name": "PHP", "icon": "php" }, { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    { "name": "convoa_frontend", "url": "https://github.com/AhmadMujtaba2005/convoa_frontend", "description": "Website redesign for an AI voice assistant SaaS.", "language": "TypeScript", "tags": ["Next.js", "Ant Design"] },
+    { "name": "task-manager-api-mongodb", "url": "https://github.com/AhmadMujtaba2005/task-manager-api-mongodb", "description": "REST API for task management with full CRUD.", "language": "JavaScript", "tags": ["Express", "MongoDB"] },
+    { "name": "Operating-System-Lab-Programs", "url": "https://github.com/AhmadMujtaba2005/Operating-System-Lab-Programs", "description": "Processes, IPC, threads and synchronization labs.", "language": "C", "tags": ["POSIX", "Linux"] },
+    { "name": "MovieDiscoveryWebsite", "url": "https://github.com/AhmadMujtaba2005/MovieDiscoveryWebsite", "description": "A web app for discovering movies.", "language": "JavaScript", "tags": ["Web app", "Frontend"] }
+  ],
+  "links": [
+    { "label": "Instagram", "url": "https://www.instagram.com/aahmadmujtabaa/", "icon": "instagram" },
+    { "label": "GitHub", "url": "https://github.com/AhmadMujtaba2005", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ahmad-mujtaba-m042/", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:mujtabaahmad908@gmail.com", "icon": "gmail" }
+  ],
+  "colors": {
+    "light": { "card": "#F0F7FF", "border": "#CFE2F5", "text": "#0A1A2B", "muted": "#54708C", "squares": ["#DFEBF8", "#B9DBFA", "#6FB6F5", "#1E88E5", "#0D4F94"] },
+    "dark": { "card": "#0A111C", "border": "#1A2A3F", "text": "#EEF6FF", "muted": "#8DA5C0", "squares": ["#101D2E", "#0F3560", "#1565B0", "#2F9BFF", "#7CC8FF"] }
+  }
+}
